@@ -1,0 +1,48 @@
+.dashboard {
+  display: grid;
+  gap: 20px;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.dashboard-cards button {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 110px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--red);
+  cursor: pointer;
+  text-align: left;
+  box-shadow: var(--soft-shadow);
+}
+
+.dashboard-cards button > svg:last-child {
+  margin-left: auto;
+}
+
+.dashboard-cards span {
+  flex: 1;
+}
+
+.dashboard-cards small,
+.dashboard-cards strong {
+  display: block;
+}
+
+.dashboard-cards small {
+  color: var(--muted);
+}
+
+.dashboard-cards strong {
+  margin-top: 4px;
+  color: var(--ink);
+  font-size: 21px;
+}

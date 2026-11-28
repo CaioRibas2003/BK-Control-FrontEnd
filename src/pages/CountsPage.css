@@ -1,0 +1,69 @@
+ .counts-page { display:grid; gap:20px; }
+.counts-heading { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+.counts-heading h2 { display:flex; align-items:center; gap:10px; margin:0; font-size:24px; }
+.counts-heading p,.count-help { color:var(--muted); margin:6px 0 0; font-size:14px; }
+.count-panel { background:white; border:1px solid var(--line); border-radius:16px; padding:24px; box-shadow:var(--soft-shadow); }
+.count-meta { display:flex; flex-wrap:wrap; gap:12px 28px; padding:16px 20px; background:white; border:1px solid var(--line); border-radius:12px; font-size:14px; }
+.count-list-toolbar { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:20px; }
+.count-search { display:flex; align-items:center; gap:10px; flex:1; min-width:0; max-width:560px; }
+.counts-page input { border:1px solid var(--line); border-radius:8px; padding:10px 12px; width:100%; background:white; min-width:0; color:var(--ink); }
+.count-table-scroll { overflow:auto; margin-bottom:16px; }
+.counts-page table { width:100%; border-collapse:collapse; text-align:left; white-space:nowrap; }
+.counts-page th { color:var(--muted); font-size:12px; background:#fafafa; }
+.counts-page th,.counts-page td { border-bottom:1px solid var(--line); padding:14px 12px; }
+.counts-page small { display:block; color:var(--muted); font-size:12px; }
+.count-badge { background:#f0f1f3; color:#555; padding:5px 10px; border-radius:24px; font-size:12px; }
+.count-badge.is-open { background:#eaf5ee; color:#22623c; }
+.counts-page fieldset { border:0; padding:0; margin:0; min-width:0; }
+.counts-page legend { font-weight:700; margin-bottom:16px; }
+.count-row { display:grid; grid-template-columns:minmax(140px,1.3fr) repeat(3,minmax(120px,1fr)) auto; align-items:start; gap:14px; padding:20px 0; border-top:1px solid var(--line); }
+.count-row label { font-size:12px; color:var(--muted); }
+.count-row input { display:block; margin-top:6px; }
+.count-row-product { padding-top:6px; }
+.count-row .button { margin-top:23px; }
+.count-picker { margin-top:16px; }
+.count-picker h3 { margin-top:0; }
+.count-picker ul { padding:0; list-style:none; max-height:280px; overflow:auto; }
+.count-picker li { display:flex; justify-content:space-between; align-items:center; gap:16px; padding:10px 0; border-bottom:1px solid var(--line); }
+.count-actions { display:flex; justify-content:flex-end; gap:12px; margin-top:24px; }
+.count-error,.count-notice { padding:14px 18px; border-radius:10px; }
+.count-error { background:#fff0f0; color:#9c1920; }
+.count-notice { background:#eef7ef; color:#245b31; }
+@media(max-width:1100px) { .count-row { grid-template-columns:repeat(2,minmax(0,1fr)); } .count-row-product { grid-column:1/-1; } }
+@media(max-width:600px) { .count-row { grid-template-columns:1fr; } .count-panel { padding:16px; } .count-row .button { margin-top:0; } }
+
+
+.count-list-toolbar .count-refresh-button { display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; width:36px; min-height:36px; padding:0; }
+
+.count-row-actions { display:flex; flex-wrap:wrap; gap:8px; padding-top:23px; }
+.count-row-actions .button { margin-top:0; }
+@media(max-width:600px) { .count-row-actions { padding-top:0; } }
+
+.count-field { display:flex; align-items:flex-start; gap:8px; min-width:0; }
+.count-field label { flex:1; min-width:0; }
+.count-field .count-add-expiration { display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; width:40px; padding:0; margin-top:23px; }
+.count-row-actions .button { display:inline-flex; align-items:center; justify-content:center; width:40px; padding:0; }
+@media(max-width:600px) { .count-field .count-add-expiration { margin-top:23px; } }
+
+.count-picker li { padding:0; }
+.count-product-result { display:block; width:100%; padding:12px; border:0; background:white; color:var(--ink); text-align:left; font:inherit; cursor:pointer; border-radius:8px; }
+.count-product-result:hover,.count-product-result:focus-visible { background:#f0f1f3; }
+.count-product-result:focus-visible { outline:2px solid #237a45; outline-offset:-2px; }
+
+.button.count-details-button { border-color:#e8cf80; background:#fff8df; color:#7a5b0d; }
+.button.count-edit-button { display:inline-flex; align-items:center; justify-content:center; vertical-align:middle; width:40px; padding:0; }
+.count-info { position:relative; display:inline-flex; vertical-align:middle; margin-left:6px; }
+.count-info-trigger { display:inline-flex; align-items:center; justify-content:center; padding:2px; border:0; border-radius:50%; background:transparent; color:var(--muted); cursor:help; }
+.count-info-trigger:focus-visible { outline:2px solid #237a45; outline-offset:2px; }
+.count-info-tooltip { position:absolute; z-index:10; top:calc(100% + 8px); left:0; width:340px; max-width:calc(100vw - 64px); padding:12px 14px; border:1px solid var(--line); border-radius:8px; background:var(--ink); color:white; box-shadow:var(--soft-shadow); font-size:13px; font-weight:400; line-height:1.5; visibility:hidden; opacity:0; }
+.count-info:hover .count-info-tooltip,.count-info:focus-within .count-info-tooltip { visibility:visible; opacity:1; }
+@media(max-width:600px) { .count-info-tooltip { left:auto; right:0; } }
+.count-info-tooltip ul { margin:0; padding-left:18px; }
+.count-info-tooltip li + li { margin-top:6px; }
+
+.count-filters { display:flex; flex-wrap:wrap; align-items:flex-end; gap:12px; margin-bottom:20px; }
+.count-filters label { display:flex; flex-direction:column; gap:6px; font-size:12px; color:var(--muted); min-width:150px; flex:1; }
+.count-filters select { min-height:40px; width:100%; border:1px solid var(--line); border-radius:8px; padding:8px 12px; background:white; color:var(--ink); font:inherit; }
+.count-sort { display:inline-flex; align-items:center; gap:8px; padding:0; border:0; background:transparent; color:inherit; font:inherit; font-weight:700; cursor:pointer; }
+.count-sort:focus-visible { outline:2px solid #237a45; outline-offset:4px; }
+.counts-page th[aria-sort="ascending"],.counts-page th[aria-sort="descending"] { color:var(--ink); }

@@ -1,0 +1,27 @@
+.users-panel { padding: 18px; border: 1px solid var(--line); border-radius: 8px; background: #fff; box-shadow: var(--soft-shadow); }.users-panel + .users-panel { margin-top: 20px; }.users-panel header { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:18px; }.users-panel header h2,.users-panel header p { margin:0; }.users-panel header p { color:var(--muted); font-size:12px; font-weight:800; text-transform:uppercase; }.users-panel .button { display:inline-flex; align-items:center; gap:7px; }.users-panel table { width:100%; min-width:700px; border-collapse:collapse; }.users-panel th,.users-panel td { padding:13px 12px; border-bottom:1px solid var(--line); text-align:left; }.users-panel th { color:var(--muted); font-size:12px; text-transform:uppercase; }.users-panel td strong,.users-panel td span { display:block; }.users-panel td span { color:var(--muted); font-size:13px; }.role-badge { display:inline-block!important; width:max-content; padding:4px 8px; border-radius:20px; background:#fff3df; color:#8a5000!important; font-weight:800; }.users-inactive { opacity:.9; }
+
+.users-panel .action-row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.users-panel .actions-heading,
+.users-panel .actions-cell {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.users-panel .icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  min-height: 38px;
+  padding: 0;
+  gap: 0;
+}
+
+.users-panel .icon-button svg {
+  display: block;
+}

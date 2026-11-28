@@ -1,0 +1,17 @@
+.confirmation-modal {
+  display: grid;
+  gap: 24px;
+  padding: 20px;
+}
+
+.confirmation-modal p {
+  margin: 0;
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+.confirmation-modal__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}

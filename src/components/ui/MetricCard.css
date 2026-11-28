@@ -1,0 +1,29 @@
+.metric-card {
+  min-height: 66px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: var(--soft-shadow);
+}
+
+.metric-card span {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.metric-card strong {
+  display: block;
+  margin-top: 4px;
+  color: var(--red);
+  font-size: 24px;
+  line-height: 1;
+}
+
+.metric-card .metric-card__value--compact {
+  font-size: 18px;
+  line-height: 1.15;
+  white-space: nowrap;
+}

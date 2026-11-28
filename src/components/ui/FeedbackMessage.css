@@ -1,0 +1,23 @@
+.feedback {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  z-index: 80;
+  width: min(360px, calc(100vw - 32px));
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-weight: 700;
+  box-shadow: 0 18px 50px rgba(5, 7, 13, 0.14);
+}
+
+.feedback--error {
+  border: 1px solid rgba(210, 35, 42, 0.28);
+  background: #fff0f0;
+  color: #a71920;
+}
+
+.feedback--success {
+  border: 1px solid rgba(122, 91, 13, 0.28);
+  background: #fff8df;
+  color: #6f5209;
+}

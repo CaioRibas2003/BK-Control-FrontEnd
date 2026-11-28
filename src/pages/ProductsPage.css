@@ -1,0 +1,15 @@
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(150px, 220px));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.inactive-section { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: start; gap: 12px; margin-top: 20px; }
+.inactive-section .product-list { width: 100%; }
+
+@media (max-width: 860px) {
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+}

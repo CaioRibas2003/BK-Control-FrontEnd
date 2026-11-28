@@ -1,0 +1,43 @@
+.button {
+  min-height: 40px;
+  border-radius: 7px;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+  padding: 0 12px;
+}
+
+.button--primary {
+  border: 1px solid var(--red);
+  background: var(--red);
+  color: #fff;
+}
+
+.button:disabled {
+  cursor: wait;
+  opacity: 0.72;
+}
+
+.button--secondary {
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--red);
+}
+
+.button--danger {
+  border: 1px solid rgba(210, 35, 42, 0.22);
+  background: #fff3ef;
+  color: var(--red-deep);
+}
+
+.button.edit-button {
+  border-color: #b8d7f3;
+  background: #eef7ff;
+  color: #1769aa;
+}
+
+.button.create-button {
+  border-color: #a9d9bc;
+  background: #eaf8ef;
+  color: #237a45;
+}

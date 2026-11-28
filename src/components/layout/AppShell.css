@@ -1,0 +1,26 @@
+.app-shell {
+  --sidebar-width: 320px;
+  min-height: 100vh;
+  background: var(--pearl);
+  color: var(--ink);
+}
+
+.workspace {
+  width: 100%;
+  min-height: 100vh;
+  padding: 18px;
+}
+
+@media (min-width: 1024px) {
+  .workspace {
+    padding: 40px 40px 40px calc(var(--sidebar-width) + 32px);
+    transition: padding-left 180ms ease;
+  }
+
+}
+
+@media (max-width: 560px) {
+  .workspace {
+    padding: 14px;
+  }
+}

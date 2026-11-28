@@ -1,0 +1,47 @@
+.topbar {
+  display: flex;
+  align-items: center;
+  min-height: 92px;
+  margin: -18px -18px 32px;
+  padding: 0 18px;
+  border-bottom: 1px solid var(--line);
+  background: #fff;
+}
+
+.topbar .eyebrow {
+  margin: 0 0 4px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.topbar h1 {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(30px, 4vw, 40px);
+  line-height: 1.05;
+}
+
+@media (min-width: 1024px) {
+  .topbar {
+    margin: -40px -40px 36px calc((var(--sidebar-width) + 32px) * -1);
+    padding: 0 40px 0 calc(var(--sidebar-width) + 32px);
+    transition:
+      margin-left 180ms ease,
+      padding-left 180ms ease;
+  }
+
+  .app-shell.is-sidebar-hidden .topbar {
+    margin-left: -40px;
+    padding-left: 40px;
+  }
+}
+
+@media (max-width: 560px) {
+  .topbar {
+    margin: -14px -14px 24px;
+    padding-inline: 14px;
+  }
+}
